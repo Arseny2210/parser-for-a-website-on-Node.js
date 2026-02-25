@@ -1,0 +1,33 @@
+# dependencies
+node_modules/
+
+# logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# env
+.env
+.env.local
+
+# OS
+.DS_Store
+Thumbs.db
+
+# build / temp
+dist/
+build/
+tmp/
+temp/
+
+# parser output (если создаются)
+images/
+documents/
+*.xlsx
+
+# IDE
+.vscode/
+.idea/
+
+# misc
+*.log
